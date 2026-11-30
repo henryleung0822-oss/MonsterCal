@@ -749,9 +749,9 @@ body.pvp-mode #header{display:none!important}
     <div class="mbox">
         <h3>📢 公告</h3>
         <p style="font-size:15px;line-height:1.8;text-align:left;white-space:pre-line"><strong>新增</strong>
-增加了四個訓練場及四個道場(簡易方程)，及對應成就。</p>
+增加了五個訓練場及五個道場(百分數)，及對應成就。</p>
 <p style="font-size:15px;line-height:1.8;text-align:left;white-space:pre-line"><strong>新增</strong>
-增加了兩個道具：能量餅乾及能量飯糰，以增加精靈的能力。</p>
+五隻精靈。</p>
        <button class="btn btn-primary" onclick="closeModal('announcementmodal')">知道了</button>
     </div>
 </div>
@@ -938,7 +938,22 @@ monster_19_b:{id:'monster_19_b',num:19,tier:'b',name:'合金駒',elem:'金',hp:1
 monster_19_c:{id:'monster_19_c',num:19,tier:'c',name:'天鋼神駒',elem:'金',hp:150,atk:160,def:120,spd:200,cha:160,evo:null,evoReq:Infinity,emoji:'🐎'},
 monster_20_a:{id:'monster_20_a',num:20,tier:'a',name:'沼泥鱷',elem:'土',hp:140,atk:180,def:140,spd:100,cha:140,evo:'monster_20_b',evoReq:180,emoji:'🐊'},
 monster_20_b:{id:'monster_20_b',num:20,tier:'b',name:'泥漿鱷',elem:'土',hp:150,atk:190,def:150,spd:110,cha:150,evo:'monster_20_c',evoReq:220,emoji:'🐊'},
-monster_20_c:{id:'monster_20_c',num:20,tier:'c',name:'熔岩鱷',elem:'土',hp:160,atk:200,def:160,spd:120,cha:160,evo:null,evoReq:Infinity,emoji:'🐊'}
+monster_20_c:{id:'monster_20_c',num:20,tier:'c',name:'熔岩鱷',elem:'土',hp:160,atk:200,def:160,spd:120,cha:160,evo:null,evoReq:Infinity,emoji:'🐊'},
+monster_21_a:{id:'monster_21_a',num:21,tier:'a',name:'火毛獅',elem:'火',hp:220,atk:220,def:220,spd:220,cha:220,evo:'monster_21_b',evoReq:260,emoji:'🦁'},
+monster_21_b:{id:'monster_21_b',num:21,tier:'b',name:'焰鬃獅',elem:'火',hp:230,atk:230,def:230,spd:230,cha:230,evo:'monster_21_c',evoReq:340,emoji:'🦁'},
+monster_21_c:{id:'monster_21_c',num:21,tier:'c',name:'烈陽獅王',elem:'火',hp:240,atk:240,def:240,spd:240,cha:240,evo:null,evoReq:Infinity,emoji:'🦁'},
+monster_22_a:{id:'monster_22_a',num:22,tier:'a',name:'水手企鵝',elem:'水',hp:240,atk:200,def:230,spd:210,cha:220,evo:'monster_22_b',evoReq:260,emoji:'🐧'},
+monster_22_b:{id:'monster_22_b',num:22,tier:'b',name:'海盜企鵝',elem:'水',hp:250,atk:210,def:240,spd:220,cha:230,evo:'monster_22_c',evoReq:340,emoji:'🐧'},
+monster_22_c:{id:'monster_22_c',num:22,tier:'c',name:'海賊企鵝皇',elem:'水',hp:260,atk:220,def:250,spd:230,cha:240,evo:null,evoReq:Infinity,emoji:'🐧'},
+monster_23_a:{id:'monster_23_a',num:23,tier:'a',name:'鹿茸仔',elem:'木',hp:240,atk:180,def:240,spd:220,cha:220,evo:'monster_23_b',evoReq:260,emoji:'🦌'},
+monster_23_b:{id:'monster_23_b',num:23,tier:'b',name:'花枝鹿',elem:'木',hp:250,atk:190,def:250,spd:230,cha:230,evo:'monster_23_c',evoReq:340,emoji:'🦌'},
+monster_23_c:{id:'monster_23_c',num:23,tier:'c',name:'仙蹤鹿王',elem:'木',hp:260,atk:200,def:260,spd:240,cha:240,evo:null,evoReq:Infinity,emoji:'🦌'},
+monster_24_a:{id:'monster_24_a',num:24,tier:'a',name:'螺絲貓',elem:'金',hp:230,atk:240,def:220,spd:180,cha:220,evo:'monster_24_b',evoReq:260,emoji:'🐱'},
+monster_24_b:{id:'monster_24_b',num:24,tier:'b',name:'裝甲貓',elem:'金',hp:240,atk:250,def:230,spd:190,cha:230,evo:'monster_24_c',evoReq:340,emoji:'🐱'},
+monster_24_c:{id:'monster_24_c',num:24,tier:'c',name:'金剛貓皇',elem:'金',hp:250,atk:260,def:240,spd:200,cha:240,evo:null,evoReq:Infinity,emoji:'🐱'},
+monster_25_a:{id:'monster_25_a',num:25,tier:'a',name:'土紋蛇',elem:'土',hp:200,atk:230,def:200,spd:250,cha:220,evo:'monster_25_b',evoReq:260,emoji:'🐍'},
+monster_25_b:{id:'monster_25_b',num:25,tier:'b',name:'岩鱗蛇',elem:'土',hp:210,atk:240,def:210,spd:260,cha:230,evo:'monster_25_c',evoReq:340,emoji:'🐍'},
+monster_25_c:{id:'monster_25_c',num:25,tier:'c',name:'地龍蛇皇',elem:'土',hp:220,atk:250,def:220,spd:270,cha:240,evo:null,evoReq:Infinity,emoji:'🐍'}
 };
 const STATS=['hp','atk','def','spd','cha'];
 const STAT_LABEL={hp:'最大血量',atk:'攻擊力',def:'防禦力',spd:'速度',cha:'吸引力'};
@@ -1036,6 +1051,11 @@ t22:{id:'t22',name:'訓練場 22',type:'T',topic:'LINEAR1',base:15,spawns:{'mons
 t23:{id:'t23',name:'訓練場 23',type:'T',topic:'LINEAR2',base:25,spawns:{'monster_02_b':0.2,'monster_07_b':0.3,'monster_12_a':0.3,'monster_17_a':0.1,'monster_17_b':0.1}},
 t24:{id:'t24',name:'訓練場 24',type:'T',topic:'LINEAR3',base:50,spawns:{'monster_03_b':0.2,'monster_08_b':0.3,'monster_13_a':0.3,'monster_18_a':0.1,'monster_18_b':0.1}},
 t25:{id:'t25',name:'訓練場 25',type:'T',topic:'LINEAR4',base:60,spawns:{'monster_05_b':0.2,'monster_10_b':0.3,'monster_15_a':0.3,'monster_20_a':0.1,'monster_20_b':0.1}},
+t26:{id:'t26',name:'訓練場 26',type:'T',topic:'PCT1',base:20,spawns:{'monster_06_b':0.3,'monster_06_c':0.1,'monster_16_a':0.3,'monster_16_b':0.2,'monster_21_a':0.1}},
+t27:{id:'t27',name:'訓練場 27',type:'T',topic:'PCT2',base:20,spawns:{'monster_07_b':0.3,'monster_07_c':0.1,'monster_17_a':0.3,'monster_17_b':0.2,'monster_22_a':0.1}},
+t28:{id:'t28',name:'訓練場 28',type:'T',topic:'PCT3',base:20,spawns:{'monster_08_b':0.3,'monster_08_c':0.1,'monster_18_a':0.3,'monster_18_b':0.2,'monster_23_a':0.1}},
+t29:{id:'t29',name:'訓練場 29',type:'T',topic:'PCT4',base:20,spawns:{'monster_09_b':0.3,'monster_09_c':0.1,'monster_19_a':0.3,'monster_19_b':0.2,'monster_24_a':0.1}},
+t30:{id:'t30',name:'訓練場 30',type:'T',topic:'PCT5',base:20,spawns:{'monster_10_b':0.3,'monster_10_c':0.1,'monster_20_a':0.3,'monster_20_b':0.2,'monster_25_a':0.1}},
 
 g1:{id:'g1',name:'道場 1 (加法)',type:'G',topic:'ADD',base:15,enemy:'monster_04_a',
     override:{hp:120,atk:100,def:30,spd:40,cha:20},effect:'spdUp',effectTxt:'每回合完結：敵方速度 +10'},
@@ -1087,7 +1107,12 @@ g21:{id:'g21',name:'道場 21 (正負數分數加減乘法混算)',type:'G',topi
 g22:{id:'g22',name:'道場 22（一元一次方程1）',type:'G',topic:'LINEAR1',base:10,enemy:'monster_06_c',override:{hp:400,atk:260,def:210,spd:280,cha:250},effect:'hpDrain70',effectTxt:'每回合完結：我方血量 −70'},
 g23:{id:'g23',name:'道場 23（一元一次方程2）',type:'G',topic:'LINEAR2',base:20,enemy:'monster_07_c',override:{hp:420,atk:260,def:220,spd:250,cha:250},effect:'eHeal70',effectTxt:'每回合完結：敵方回復血量 +70'},
 g24:{id:'g24',name:'道場 24（一元一次方程3）',type:'G',topic:'LINEAR3',base:45,enemy:'monster_08_c',override:{hp:450,atk:240,def:200,spd:340,cha:250},effect:'pSpdDown70',effectTxt:'每回合完結：我方速度 −70'},
-g25:{id:'g25',name:'道場 25（一元一次方程4）',type:'G',topic:'LINEAR4',base:55,enemy:'monster_10_c',override:{hp:420,atk:300,def:260,spd:220,cha:250},effect:'eDefUp50',effectTxt:'每回合完結：敵方防禦力 +50'}
+g25:{id:'g25',name:'道場 25（一元一次方程4）',type:'G',topic:'LINEAR4',base:55,enemy:'monster_10_c',override:{hp:420,atk:300,def:260,spd:220,cha:250},effect:'eDefUp50',effectTxt:'每回合完結：敵方防禦力 +50'},
+g26:{id:'g26',name:'道場 26（百分數1）',type:'G',topic:'PCT1',base:15,enemy:'monster_16_c',override:{hp:400,atk:300,def:300,spd:300,cha:250},effect:'hpDrain80',effectTxt:'每回合完結：我方血量 −80'},
+g27:{id:'g27',name:'道場 27（百分數2）',type:'G',topic:'PCT2',base:15,enemy:'monster_17_c',override:{hp:420,atk:250,def:430,spd:300,cha:250},effect:'eDefUp80',effectTxt:'每回合完結：敵方防禦力 +80'},
+g28:{id:'g28',name:'道場 28（百分數3）',type:'G',topic:'PCT3',base:15,enemy:'monster_18_c',override:{elem:'水',hp:450,atk:200,def:400,spd:300,cha:250},effect:'eHeal80',effectTxt:'每回合完結：敵方回復血量 +80'},
+g29:{id:'g29',name:'道場 29（百分數4）',type:'G',topic:'PCT4',base:15,enemy:'monster_19_c',override:{hp:420,atk:250,def:280,spd:350,cha:250},effect:'pSpdDown80',effectTxt:'每回合完結：我方速度 −80'},
+g30:{id:'g30',name:'道場 30（百分數5）',type:'G',topic:'PCT5',base:15,enemy:'monster_20_c',override:{hp:430,atk:250,def:310,spd:300,cha:250},effect:'eSpdUp80',effectTxt:'每回合完結：敵方速度 +80'}
 };
 
 
@@ -1096,18 +1121,18 @@ FRACADD:'分數加法',FRACSUB:'分數減法',FRACMUL:'分數乘法',FRACMIX:'�
 NMUL:'正負數乘法',
 NFRACMUL:'正負數分數乘法',
 NFRACMIX:'正負數分數加減乘法混算',
-LINEAR:'一元一次方程1',LINEAR1:'一元一次方程1',LINEAR2:'一元一次方程2',LINEAR3:'一元一次方程3',LINEAR4:'一元一次方程4'
+LINEAR:'一元一次方程1',LINEAR1:'一元一次方程1',LINEAR2:'一元一次方程2',LINEAR3:'一元一次方程3',LINEAR4:'一元一次方程4',PCT1:'百分數（1）',PCT2:'百分數（2）',PCT3:'百分數（3）',PCT4:'百分數（4）',PCT5:'百分數（5）'
 };
 
 
 const GYM_IDS=[
 'g1','g2','g3','g4','g5','g6','g7','g8','g9','g10',
-'g11','g12','g13','g14','g15','g16','g17','g18','g19','g20','g21','g22','g23','g24','g25'
+'g11','g12','g13','g14','g15','g16','g17','g18','g19','g20','g21','g22','g23','g24','g25','g26','g27','g28','g29','g30'
 ];
 
 const TRAIN_IDS=[
 't1','t2','t3','t4','t5','t6','t7','t8','t9','t10',
-'t11','t12','t13','t14','t15','t16','t17','t18','t19','t20','t21','t22','t23','t24','t25'
+'t11','t12','t13','t14','t15','t16','t17','t18','t19','t20','t21','t22','t23','t24','t25','t26','t27','t28','t29','t30'
 ];
 
 const zeroMap=ks=>ks.reduce((o,k)=>(o[k]=0,o),{});
@@ -1615,6 +1640,11 @@ const ACHS=[{id:'first_win',n:'初出茅廬',d:'擊敗 1 隻精靈',f:()=>S.stat
 {id:'gym23',n:'方程專家',d:'通過道場 23',f:()=>(S.gyms.g23||0)>=1},
 {id:'gym24',n:'解題高手',d:'通過道場 24',f:()=>(S.gyms.g24||0)>=1},
 {id:'gym25',n:'破解方程式',d:'通過道場 25',f:()=>(S.gyms.g25||0)>=1},
+{id:'gym26',n:'格價好手',d:'通過道場 26',f:()=>(S.gyms.g26||0)>=1},
+{id:'gym27',n:'優惠專家',d:'通過道場 27',f:()=>(S.gyms.g27||0)>=1},
+{id:'gym28',n:'折扣高手',d:'通過道場 28',f:()=>(S.gyms.g28||0)>=1},
+{id:'gym29',n:'賺錢商家',d:'通過道場 29',f:()=>(S.gyms.g29||0)>=1},
+{id:'gym30',n:'百分數之王',d:'通過道場 30',f:()=>(S.gyms.g30||0)>=1},
 {id:'dex3',n:'收集新手',d:'累計收服 3 隻精靈',f:()=>S.stats.catch>=3},
 {id:'catch10',n:'捕捉達人',d:'累計收服 10 隻精靈',f:()=>S.stats.catch>=10},
 {id:'catch50',n:'精靈收集者',d:'累計收服 50 隻精靈',f:()=>S.stats.catch>=50},
@@ -2282,7 +2312,7 @@ function makeMonster(id,override){
     const m=M[id];
     /* 训练场野生精灵：每项能力在预设值上随机 -5 ~ +5 波动，增加可玩性；道场指定值不受影响 */
     const jit=override?v=>v:v=>v+ri(-5,5);
-    const e={id,mId:id,name:m.name,elem:m.elem,emoji:m.emoji,maxHp:clamp(jit((override||m).hp??m.hp))};
+    const e={id,mId:id,name:m.name,elem:(override&&override.elem)||m.elem,emoji:m.emoji,maxHp:clamp(jit((override||m).hp??m.hp))};
     STATS.forEach(k=>e[k]=clamp(jit((override&&override[k]!==undefined)?override[k]:m[k])));
     e.chp=e.maxHp;
     return e;
@@ -2295,7 +2325,7 @@ function startBattle(vid){
     B.p={mId:S.pid,name:M[S.pid].name,elem:M[S.pid].elem,emoji:M[S.pid].emoji,maxHp:S.max,chp:S.php,...clampStats(S.ps)};
     B.e=(v.type==='G')?makeMonster(v.enemy,v.override):makeMonster(pickRandom(v.spawns));
     /* 只有 LINEAR 題型使用文字題版面；離開時自動移除 */
-    document.getElementById('battle').classList.toggle('text-mode',v.topic.startsWith('LINEAR'));
+    document.getElementById('battle').classList.toggle('text-mode',v.topic.startsWith('LINEAR')||v.topic.startsWith('PCT'));
     applyKeypadOrder();
     showScreen('battle');
     setKeys(false);showIdle();
@@ -2379,8 +2409,12 @@ function makeQuestion(tp){
     const isFrac=(tp==='FRAC'||tp==='FRACADD'||tp==='FRACSUB'||tp==='FRACMUL'||tp==='FRACMIX'||tp==='FRACMULMIX');
     let qh='',a=0,n=0,d=1;
 
+    /* ===== 百分數題型 1–5 ===== */
+    if(/^PCT[1-5]$/.test(tp)){
+        const r=genQPercent(tp); qh=esc(r.qh); a=r.a; n=r.n; d=r.d;
+    }
     /* ===== 一元一次方程 1–4 ===== */
-    if(tp==='LINEAR'||tp==='LINEAR1'||tp==='LINEAR2'||tp==='LINEAR3'||tp==='LINEAR4'){
+    else if(tp==='LINEAR'||tp==='LINEAR1'||tp==='LINEAR2'||tp==='LINEAR3'||tp==='LINEAR4'){
         const r=genQLinear(tp==='LINEAR'?'LINEAR1':tp);
         qh=r.qh; a=r.a; n=r.n; d=r.d;
     }
@@ -2462,6 +2496,56 @@ function genQLinear(type='LINEAR1'){
     }
     if(ans.n===0)ans.n=0;
     return {qh:type==='LINEAR4'?q:esc(q),a:ans.n/ans.d,n:ans.n,d:ans.d};
+}
+
+
+/* ===== 百分數題型 1–5：精確以有理數儲存答案 ===== */
+function genQPercent(type){
+    const b=ri(10,99);
+    let q='',ans;
+    if(type==='PCT1'){
+        const a=ri(100,999);
+        ans=rat(a*(100-b),100);
+        q=`一件物品的標價是 ${a} 元，現提供 ${b}% 的折扣優惠，問售價是多少？`;
+    }else if(type==='PCT2'){
+        let a,c;
+        for(let i=0;i<2000;i++){
+            c=ri(100,999);
+            const numerator=c*100, denominator=100-b;
+            if(numerator%denominator===0){a=numerator/denominator;break}
+        }
+        if(a===undefined)return genQPercent(type);
+        ans=rat(a,1);
+        q=`一件物品在 ${b}% 的折扣優惠後，售價是 ${c} 元，問標價是多少？`;
+    }else if(type==='PCT3'){
+        let a,d;
+        for(let i=0;i<1000;i++){
+            a=ri(100,999);const v=a*b/100;
+            if(Number.isInteger(v)&&v>0){d=v;break}
+        }
+        if(d===undefined)return genQPercent(type);
+        ans=rat(a,1);
+        q=`一件物品在 ${b}% 的折扣優惠後，便宜了 ${d} 元，問標價是多少？`;
+    }else if(type==='PCT4'){
+        let cost,e;
+        for(let i=0;i<2000;i++){
+            cost=ri(100,999);const v=cost*(100+b)/100;
+            if(Number.isInteger(v)){e=v;break}
+        }
+        if(e===undefined)return genQPercent(type);
+        ans=rat(cost,1);
+        q=`一件物品以 ${e} 元出售，會賺 ${b}%，問成本是多少？`;
+    }else{
+        let cost,e;
+        for(let i=0;i<2000;i++){
+            cost=ri(100,999);const v=cost*(100-b)/100;
+            if(Number.isInteger(v)&&v>0){e=v;break}
+        }
+        if(e===undefined)return genQPercent(type);
+        ans=rat(cost,1);
+        q=`一件物品以 ${e} 元出售，會虧損 ${b}%，問成本是多少？`;
+    }
+    return {qh:q,a:ans.n/ans.d,n:ans.n,d:ans.d};
 }
 
 
@@ -3030,17 +3114,22 @@ function resolveRound(){
     if(v.effect==='hpDrain20'){B.p.chp-=20;}
     if(v.effect==='hpDrain50'){B.p.chp-=50;}
     if(v.effect==='hpDrain70'){B.p.chp-=70;}
+    if(v.effect==='hpDrain80'){B.p.chp-=80;}
     if(v.effect==='eHeal10'){B.e.chp=Math.min(B.e.maxHp,B.e.chp+10);}
     if(v.effect==='eHeal20'){B.e.chp=Math.min(B.e.maxHp,B.e.chp+20);}
     if(v.effect==='eHeal30'){B.e.chp=Math.min(B.e.maxHp,B.e.chp+30);}
     if(v.effect==='eHeal50'){B.e.chp=Math.min(B.e.maxHp,B.e.chp+50);}
     if(v.effect==='eHeal70'){B.e.chp=Math.min(B.e.maxHp,B.e.chp+70);}
+    if(v.effect==='eHeal80'){B.e.chp=Math.min(B.e.maxHp,B.e.chp+80);}
     if(v.effect==='eSpdUp30'){B.e.spd=clamp(B.e.spd+30);}
     if(v.effect==='eSpdUp50'){B.e.spd=clamp(B.e.spd+50);}
     if(v.effect==='eDefUp50'){B.e.def=clamp(B.e.def+50);}
+    if(v.effect==='eDefUp80'){B.e.def=clamp(B.e.def+80);}
+    if(v.effect==='eSpdUp80'){B.e.spd=clamp(B.e.spd+80);}
     if(v.effect==='pSpdDown20'){B.p.spd=clamp(B.p.spd-20);}
     if(v.effect==='pSpdDown50'){B.p.spd=clamp(B.p.spd-50);}
     if(v.effect==='pSpdDown70'){B.p.spd=clamp(B.p.spd-70);}
+    if(v.effect==='pSpdDown80'){B.p.spd=clamp(B.p.spd-80);}
     if(v.effect==='setHp1'){if(!B.fx1){B.fx1=true;B.p.chp=Math.min(B.p.chp,1);showToast('道場效果：我方血量降至 1！')}}
     B.p.chp=Math.max(0,B.p.chp);
     updBat();
